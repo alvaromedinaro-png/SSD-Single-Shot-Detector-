@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build/distribution
+build/
+dist/
+*.egg-info/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Downloaded model/data artifacts
+models/
+*.tar.gz
+*.pbtxt
+
+
+# TensorFlow: checkpoints, logs y caché de Keras
+*.ckpt
+*.ckpt.*
+*.index
+*.data-00000-of-00001
+checkpoint
+logs/
+tf_logs/
